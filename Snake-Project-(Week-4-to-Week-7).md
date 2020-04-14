@@ -5,10 +5,14 @@ Snake game is a common game ever since 1997 where the designer Taneli Armento wa
 # **Functional Issues/ Logical Error Discovered**
 
 1. Horizontal movement is slower than vertical
-2. Score points remains unchanged even after catching/ eating the food symbol '@'
+
+2. Score points remains unchanged even after catching/ eating the food symbol '@' but if the snake catch/ eats the first food symbol '@' within the time period, the score points will increase.
 [picture score point]
-3. Glitches happen in the middle of the game
+[picture with score points working]
+
+3. Glitches happen rarely in the middle of the game
 [picture glitch]
+
 4.
 
 # **Changes to the Code**

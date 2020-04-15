@@ -43,7 +43,7 @@ Snake game is a common game ever since 1997 where the designer Taneli Armento wa
 ![issue_logicalError_output](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Issues-Screenshots/issue6_logical_error.jpeg)
 
 # **Changes to the Code**
-1. More comments are added to the project as reminder, brief and understadable codes.
+1. More comments are added to the project as reminder, brief and understandable codes.
 
 2. Variable score for Score Board (int userPoints)
 

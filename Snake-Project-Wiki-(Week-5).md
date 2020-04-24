@@ -4,6 +4,7 @@
 **New variable**
 
 A new variable health for the Snake in the game.
+
 ![Wk5_var_health](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/new_var_health.jpeg)
 
 **Health deduction points every time the Snake hits an obstacle or bit it's own tail**

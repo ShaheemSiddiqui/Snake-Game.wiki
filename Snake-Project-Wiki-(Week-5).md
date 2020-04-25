@@ -1,6 +1,16 @@
 # List of Code Changes made to the file
-1. **Adding More food with different points**
+1. **Adding More food with different Score Points**
 
+Instead of one option for food the player now has four different option. Each type of food has different score points it gives the player. The food is changed from “@” to “1”, “2”, ”3”, “4”. Each food symbol is now a number the number represents the score the player will get from eating the food. All the new food will still change locations on the board if the snake has not eaten any food for some seconds. The food that has been eaten from the four foods will reappear on a new location on the screen right away.
+
+Creation of food list can be seen here:
+[[https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/CreatingFoodList.JPG|alt=Creating Food List]]
+
+The following code shows how the snake receives points, How the Food is set to a new location and How a new Obstacle is created.
+[[https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/FeedingSnake.JPG|alt=Feeding Snake]]
+
+The following game screen shows the different foods added
+[[https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/Points.JPG|alt=Feeding Snake]]
 
 2. **Adding health points or lives**
 

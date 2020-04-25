@@ -13,5 +13,12 @@ Health points will decrease by 1 and the obstacles will change randomly every ti
 
 ![Health_Deduction_Points](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/health_points.jpeg)
 
+3. **Simpler codes for drawing obstacles and snake**
 
-a
+**Create new obstacles in the program**
+
+![changes_method_obstacles](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/method_draw_obstacles.jpeg)
+
+**Draws the snake character in the program**
+
+![changes_method_draw_snake](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/method_draw_snake.jpeg)

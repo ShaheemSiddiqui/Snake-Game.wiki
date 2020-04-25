@@ -12,3 +12,6 @@ A new variable health for the Snake in the game.
 Health points will decrease by 1 and the obstacles will change randomly every time it clears the screen when the snake hits an obstacle or bit it’s on tail. The game will then clear the screen and end the game with the points shown on the terminal below the line ‘Game Over!’ when the lives or points of the health reached ‘0'.
 
 ![Health_Deduction_Points](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/health_points.jpeg)
+
+
+a

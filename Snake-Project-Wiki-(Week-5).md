@@ -1,4 +1,7 @@
 # List of Code Changes made to the file
+1. **Adding More food with different points**
+
+
 2. **Adding health points or lives**
 
 **New variable**

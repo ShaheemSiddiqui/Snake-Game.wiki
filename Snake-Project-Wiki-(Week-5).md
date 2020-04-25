@@ -9,6 +9,10 @@ Creation of food list can be seen here:
 The following code shows how the snake receives points, How the Food is set to a new location and How a new Obstacle is created.
 [[https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/FeedingSnake.JPG|alt=Feeding Snake]]
 
+**The following code shows how old food locations are removed**
+
+[[https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/RemovingFoodTraces.JPG|alt=Removing Food Traces]]
+
 The following game screen shows the different foods added
 [[https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/Points.JPG|alt=Feeding Snake]]
 
@@ -22,9 +26,13 @@ A new variable health for the Snake in the game.
 
 **Health deduction points every time the Snake hits an obstacle or bit it's own tail**
 
-Health points will decrease by 1 and the obstacles will change randomly every time it clears the screen when the snake hits an obstacle or bit it’s on tail. The game will then clear the screen and end the game with the points shown on the terminal below the line ‘Game Over!’ when the lives or points of the health reached ‘0'.
+Health points will decrease by 1 and clears the screen when the snake hits an obstacle or bit it’s on tail. The game will then clear the screen and end the game with the points shown on the terminal below the line ‘Game Over!’ when the lives or points of the health reached ‘0'.
 
 ![Health_Deduction_Points](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/health_points.jpeg)
+
+**Screenshot of Points reduced from 3 to 2**
+
+![HealthPoints](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/HealthPoints.JPG)
 
 3. **Simpler codes for drawing obstacles and snake**
 
@@ -35,3 +43,11 @@ Health points will decrease by 1 and the obstacles will change randomly every ti
 **Draws the snake character in the program**
 
 ![changes_method_draw_snake](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/method_draw_snake.jpeg)
+
+**Draws Food onto the console screen**
+
+[[https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/DrawFoodMethod.JPG|alt=Draw Food Method]]
+
+**Changes Direction of Snake**
+
+[[https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/DirectionCheckMethod.JPG|alt=Direction Check Method]] 

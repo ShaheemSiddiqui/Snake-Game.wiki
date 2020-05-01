@@ -45,6 +45,7 @@ Player will press the 'Enter' key to exit the game.
 Different sound effect is added into the game when the program is played, when the snake eats food, hits an obstacle or bit it's own tail.
 
 **Variable sound check**
+
 ![variable_soundeffect_w5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/soundeffect_wk5.jpeg)
 
 **Variables sound effect for each features**

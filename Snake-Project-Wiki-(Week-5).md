@@ -75,7 +75,7 @@ The default body length of the snake is too long and reduced to 3 units of '*'
 
 **6. Implementing Winning Requirement**
 
-The player wins the game if they reached 150 points, else 'Game Over!'. The output will be shown during and after the game. [The output screenshot in this section is an example or demo for this wiki.]
+The player wins the game if they reached 150 points, else 'Game Over!'. The output will be shown during and after the game. [The output screenshot in this section is an example set on 50 points as it is difficult to a achieve the 150 points winning requirement.]
 
 This is the variable for the score the game expected the player to reach.
 
@@ -117,6 +117,9 @@ The game had many bugs because there were no clear set boundaries. The snake wou
 ![var_boundaries_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/boundaries1_wk5.jpeg)
 
 ![snakehead_boundaries_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/boundaries3_wk5.jpeg)
+
+The following screenshot shows how snake moves from one boundary to another without moving outside the boundary:
+![snakehead_boundaries_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Game-Screens/Game-Boundary-Screen.JPG)
 
 **10. Simpler codes for drawing obstacles and snake**
 

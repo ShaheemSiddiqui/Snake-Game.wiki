@@ -36,27 +36,86 @@ Health points will decrease by 1 and clears the screen when the snake hits an ob
 
 **3. Enter to Exit Feature**
 
+Player will press the 'Enter' key to exit the game.
+
+![enter_to_exit_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/exitkey_wk5.jpeg)
+
 **4. Sound Effect for Game**
 
 Different sound effect is added into the game when the program is played, when the snake eats food, hits an obstacle or bit it's own tail.
 
+**Variable sound check**
+![variable_soundeffect_w5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/soundeffect_wk5.jpeg)
+
+**Variables sound effect for each features**
+
+![diff_var_soundeffect_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/soundeffect2_wk5.jpeg)
+
+![soundcheck_soundeffect_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/soundeffect3_wk5.jpeg)
+
+**Damage Sound Effect**
+
+![damage_soundeffect_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/soundeffect4_wk5.jpeg)
+
+**Game Over Sound Effect**
+
+![gamveover_soundeffect_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/soundeffect5_wk5.jpeg)
+
+**Background Sound Effect Loop**
+
+![background_soundeffect_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/soundeffect6_wk5.jpeg)
 
 **5. Snake Length**
 
 The default body length of the snake is too long and reduced to 3 units of '*'
 
-
+![snakelength_reduced_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/snakelength_wk5.jpeg)
 
 **6. Implementing Winning Requirement**
 
-The player wins the game if they reached 200 points, else 'Game Over!'. The output will be shown during and after the game.
+The player wins the game if they reached 150 points, else 'Game Over!'. The output will be shown during and after the game. [The output screenshot in this section is an example or demo for this wiki.]
 
+This is the variable for the score the game expected the player to reach.
 
+![var_win_wke5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/win1_wk5.jpeg)
 
-**7. Record score in the text file**
+Code showing if player reach the expected winning score, the output will appear at the top left of the screen.
 
+![output_win_if_win_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/win2_wk5.jpeg)
 
-**8. Simpler codes for drawing obstacles and snake**
+**Output during game:**
+
+![win_during_game_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Game-Screens/Game-Win-Indication.JPG)
+
+**Output after game:**
+
+![win_after_health_0_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Game-Screens/Game-Win-Screen.JPG)
+
+**7. Record Score in the Text File**
+
+This method will read the score after the game ends and record into a textfile in the directory 'Snake-Game/Snake-Game-Update-ver1.4/bin/debug/Records/Records.txt'.
+
+![method_record_score_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/record_score_wk5.jpeg)
+
+![textfile_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/recordscore_wk5.jpeg)
+
+**8. Name on Screen before Game Starts**
+
+This method will show an output asking for the player's name or username.
+
+![namescreen_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/namescreen_wk5.jpeg)
+
+**Output as shown:**
+
+![output_namescreen_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Game-Screens/Name-Screen.JPG)
+
+**9. Snake Game Boundaries**
+
+![var_boundaries_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/boundaries1_wk5.jpeg)
+
+![snakehead_boundaries_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/boundaries3_wk5.jpeg)
+
+**10. Simpler codes for drawing obstacles and snake**
 
 **Create new obstacles in the program**
 

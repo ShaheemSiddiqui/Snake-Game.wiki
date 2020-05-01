@@ -110,6 +110,7 @@ This method will show an output asking for the player's name or username.
 ![output_namescreen_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Game-Screens/Name-Screen.JPG)
 
 **9. Snake Game Boundaries**
+The game had many bugs because there were no clear set boundaries. The snake would move over the score information or would extend the game area if moved towards the bottom left of the console. Boundaries were created to avoid any related bugs. These boundaries would contain the food, obstacles and the snake inside and the bugs would be avoided. To make this possible two new variables were added that saved the max and minimum height of the console. The console height and width were also pre-set so the console opens on all computers with the same resolution. A lot of code was also modified and added to make these boundaries possible. The cursor visibility was also disabled to make the game look cleaner. The boundaries were set by consecutive “=” sign in the colour red.
 
 ![var_boundaries_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/boundaries1_wk5.jpeg)
 

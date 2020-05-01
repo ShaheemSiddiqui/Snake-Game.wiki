@@ -1,5 +1,5 @@
 # List of Code Changes made to the file
-1. **Adding More food with different Score Points**
+**1. Adding More food with different Score Points**
 
 Instead of one option for food the player now has four different option. Each type of food has different score points it gives the player. The food is changed from “@” to “1”, “2”, ”3”, “4”. Each food symbol is now a number the number represents the score the player will get from eating the food. All the new food will still change locations on the board if the snake has not eaten any food for some seconds. The food that has been eaten from the four foods will reappear on a new location on the screen right away
 
@@ -16,7 +16,7 @@ The following code shows how the snake receives points, How the Food is set to a
 The following game screen shows the different foods added
 [[https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/Points.JPG|alt=Feeding Snake]]
 
-2. **Adding health points or lives**
+**2. Adding health points or lives**
 
 **New variable**
 
@@ -34,7 +34,29 @@ Health points will decrease by 1 and clears the screen when the snake hits an ob
 
 ![HealthPoints](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/HealthPoints.JPG)
 
-3. **Simpler codes for drawing obstacles and snake**
+**3. Enter to Exit Feature**
+
+**4. Sound Effect for Game**
+
+Different sound effect is added into the game when the program is played, when the snake eats food, hits an obstacle or bit it's own tail.
+
+
+**5. Snake Length**
+
+The default body length of the snake is too long and reduced to 3 units of '*'
+
+
+
+**6. Implementing Winning Requirement**
+
+The player wins the game if they reached 200 points, else 'Game Over!'. The output will be shown during and after the game.
+
+
+
+**7. Record score in the text file**
+
+
+**8. Simpler codes for drawing obstacles and snake**
 
 **Create new obstacles in the program**
 

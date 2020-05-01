@@ -7,14 +7,14 @@ Creation of food list can be seen here:
 [[https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/CreatingFoodList.JPG|alt=Creating Food List]]
 
 The following code shows how the snake receives points, How the Food is set to a new location and How a new Obstacle is created.
-[[https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/FeedingSnake.JPG|alt=Feeding Snake]]
+[[https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/Game-Start-Screen.JPG|alt=Game Start Screen]]
 
 **The following code shows how old food locations are removed**
 
 [[https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/RemovingFoodTraces.JPG|alt=Removing Food Traces]]
 
 The following game screen shows the different foods added
-[[https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/Points.JPG|alt=Feeding Snake]]
+[[https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Game-Screens/Points.JPG|alt=Feeding Snake]]
 
 **2. Adding health points or lives**
 

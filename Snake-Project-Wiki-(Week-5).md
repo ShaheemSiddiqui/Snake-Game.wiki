@@ -95,11 +95,13 @@ Code showing if player reach the expected winning score, the output will appear 
 
 **7. Record Score in the Text File**
 
-This method will read the score after the game ends and record into a textfile in the directory 'Snake-Game/Snake-Game-Update-ver1.4/bin/debug/Records/Records.txt'.
+This method will read the score after the game ends and record score and name into a text file in the directory 'Snake-Game/Snake-Game-Update-ver1.4/bin/debug/Records/Records.txt'.
 
 ![method_record_score_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/record_score_wk5.jpeg)
-
+ 
 ![textfile_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/recordscore_wk5.jpeg)
+
+![record_score&name_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/exitkey_wk5.jpeg)
 
 **8. Name on Screen before Game Starts**
 

@@ -32,7 +32,7 @@ Health points will decrease by 1 and clears the screen when the snake hits an ob
 
 **Screenshot of Points reduced from 3 to 2**
 
-![HealthPoints](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/HealthPoints.JPG)
+![HealthPoints](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Game-Screens/Game-Boundary-Screen.JPG)
 
 **3. Enter to Exit Feature**
 

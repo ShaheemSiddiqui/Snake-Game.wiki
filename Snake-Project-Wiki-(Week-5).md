@@ -43,6 +43,7 @@ Following screenshot of the game shows how this is displayed:
 ![enter_to_exit_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Game-Screens/Game-Over-Screen.JPG)
 
 **4. Sound Effect for Game**
+
 To make the game more appealing the team had to add sound queues for when the snake eats food, hits an obstacle, the game ends and background music. This was done using “System.Media”. A few relevant sound files (.wav format) were downloaded and added to the sound folder under debug. Variables were created to load the sound files and an if function was used to keep the background music playing every time it is interrupted by a sound. The background sound was set to “PlayLooping” so it would play as long as the game is running and the other sounds were set to “Play” so the sound plays once every time there is a collision with the obstacle or a food is eaten or the game ends.
 
 **Variable sound check**
@@ -114,13 +115,15 @@ This method will show an output asking for the player's name or username.
 ![output_namescreen_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Game-Screens/Name-Screen.JPG)
 
 **9. Snake Game Boundaries**
+
 The game had many bugs because there were no clear set boundaries. The snake would move over the score information or would extend the game area if moved towards the bottom left of the console. Boundaries were created to avoid any related bugs. These boundaries would contain the food, obstacles and the snake inside and the bugs would be avoided. To make this possible two new variables were added that saved the max and minimum height of the console. The console height and width were also pre-set so the console opens on all computers with the same resolution. A lot of code was also modified and added to make these boundaries possible. The cursor visibility was also disabled to make the game look cleaner. The boundaries were set by consecutive “=” sign in the colour red.
 
 ![var_boundaries_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/boundaries1_wk5.jpeg)
 
 ![snakehead_boundaries_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/boundaries3_wk5.jpeg)
 
-The following screenshot shows how snake moves from one boundary to another without moving outside the boundary:
+**The following screenshot shows how snake moves from one boundary to another without moving outside the boundary:**
+
 ![snakehead_boundaries_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Game-Screens/Game-Boundary-Screen.JPG)
 
 **10. Simpler codes for drawing obstacles and snake**

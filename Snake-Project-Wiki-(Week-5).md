@@ -37,8 +37,10 @@ Health points will decrease by 1 and clears the screen when the snake hits an ob
 **3. Enter to Exit Feature**
 
 Player will press the 'Enter' key to exit the game.
-
 ![enter_to_exit_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Snake-Game-Changes-Screenshots/exitkey_wk5.jpeg)
+
+Following screenshot of the game shows how this is displayed:
+![enter_to_exit_wk5](https://github.com/ShaheemSiddiqui/Snake-Game/blob/master/Game-Screens/Game-Over-Screen.jpeg)
 
 **4. Sound Effect for Game**
 To make the game more appealing the team had to add sound queues for when the snake eats food, hits an obstacle, the game ends and background music. This was done using “System.Media”. A few relevant sound files (.wav format) were downloaded and added to the sound folder under debug. Variables were created to load the sound files and an if function was used to keep the background music playing every time it is interrupted by a sound. The background sound was set to “PlayLooping” so it would play as long as the game is running and the other sounds were set to “Play” so the sound plays once every time there is a collision with the obstacle or a food is eaten or the game ends.
